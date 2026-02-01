@@ -1,0 +1,7 @@
+{
+    "custom_map" : {
+        "cub::": "hipcub::",
+        "cub/block/block_shuffle.cuh": "hipcub/block/block_shuffle.hpp",
+        "cub/device/device_merge_sort.cuh": "hipcub/hipcub.hpp"
+    }
+}
